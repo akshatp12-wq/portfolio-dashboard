@@ -2,15 +2,15 @@
 "ticker":"AES",
 "source":"yahoo",
 "adjusted":true,
-"asOf":"2026-12-03",
-"fetchedAt":"2026-12-04T11:31:57+00:00",
+"asOf":"2026-12-04",
+"fetchedAt":"2026-12-05T04:20:38+00:00",
 "name":"The AES Corporation",
 "sector":"Utilities",
 "close":{
-"2026-12-03":15.04
+"2026-12-04":15.04
 },
 "adjClose":{
-"2026-12-03":15.04
+"2026-12-04":15.04
 },
 "dividends":{
 "2026-12-01":0.06369
